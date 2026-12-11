@@ -1,8 +1,8 @@
 class GitCarve < Formula
   desc "Turn messy Git changes into clean, reviewable patch series"
   homepage "https://github.com/ludwigrydberg/git-carve"
-  url "https://github.com/ludwigrydberg/git-carve/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "b1a0657f2e9fe9cf04da064f914cf457b3707cce7ddbb17ac5559ea5c929a18b"
+  url "https://github.com/ludwigrydberg/git-carve/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "2c6ea644ee43502ba42d6d2f528eb4550a74457f6d5e0ecebbe2eeb31b5ec7db"
   license "MIT"
   head "https://github.com/ludwigrydberg/git-carve.git", branch: "master"
 
